@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIGC工具 - 智能内容生成</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 跳过导航链接 - 无障碍访问 -->
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AIGC探索</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="two-words"><span>首</span><span>页</span></a></li>
+                    <li><a href="tech.html" class="two-words"><span>技术</span><span>原理</span></a></li>
+                    <li><a href="applications.html" class="two-words"><span>应用</span><span>场景</span></a></li>
+                    <li><a href="trends.html" class="two-words"><span>发展</span><span>趋势</span></a></li>
+                    <li><a href="resources.html" class="two-words"><span>学习</span><span>资源</span></a></li>
+                    <li><a href="tools.html" class="two-words active"><span>AIGC</span><span>工具</span></a></li>
+                    <li><a href="case-studies.html" class="two-words"><span>案例</span><span>研究</span></a></li>
+                    <li><a href="research.html" class="two-words"><span>最新</span><span>研究</span></a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="search-btn" aria-label="搜索"><i class="fas fa-search"></i></button>
+                    <button class="mobile-menu-btn" aria-label="菜单"><i class="fas fa-bars"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <h1>AIGC工具<span class="special-font">精选</span></h1>
+            <p>AIGC工具和平台，助您高效创作内容</p>
+        </section>
+
+        <section class="tools-categories">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-tab="text-tools">文本生成工具</button>
+                <button class="tab-btn" data-tab="image-tools">图像生成工具</button>
+                <button class="tab-btn" data-tab="audio-video-tools">音频与视频工具</button>
+            </div>
+
+            <div class="tab-content active" id="text-tools">
+                <div class="cards-container">
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>ChatGPT</h3>
+                        <p class="tool-provider">OpenAI开发的对话式AI，能够生成高质量的文本内容。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">对话生成</span>
+                            <span class="feature-tag">文章写作</span>
+                            <span class="feature-tag">代码生成</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.8/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                    
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-pen-fancy"></i>
+                        </div>
+                        <h3>Jasper</h3>
+                        <p class="tool-provider">专业的AI写作助手，特别适合营销内容和商业文案。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">营销文案</span>
+                            <span class="feature-tag">博客文章</span>
+                            <span class="feature-tag">广告创意</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.6/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                    
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-copy"></i>
+                        </div>
+                        <h3>Copy.ai</h3>
+                        <p class="tool-provider">AI驱动的文案创作工具，帮助生成各种类型的营销内容。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">社交媒体</span>
+                            <span class="feature-tag">产品描述</span>
+                            <span class="feature-tag">邮件营销</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.5/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                </div>
+            </div>
+
+            <div class="tab-content" id="image-tools">
+                <div class="cards-container">
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Midjourney</h3>
+                        <p class="tool-provider">通过Discord使用的AI图像生成工具，生成艺术性强的图像。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">艺术创作</span>
+                            <span class="feature-tag">概念设计</span>
+                            <span class="feature-tag">风格多样</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                    
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <h3>DALL-E</h3>
+                        <p class="tool-provider">OpenAI开发的图像生成模型，能够根据文本描述生成图像。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">精准生成</span>
+                            <span class="feature-tag">编辑功能</span>
+                            <span class="feature-tag">风格变换</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.7/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                    
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Stable Diffusion</h3>
+                        <p class="tool-provider">开源的图像生成模型，可以在本地部署，生成高质量图像。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">开源免费</span>
+                            <span class="feature-tag">本地部署</span>
+                            <span class="feature-tag">高度定制</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.6/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                </div>
+            </div>
+
+            <div class="tab-content" id="audio-video-tools">
+                <div class="cards-container">
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <h3>Murf AI</h3>
+                        <p class="tool-provider">AI语音生成平台，提供多种语言和声音风格的语音合成。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">语音合成</span>
+                            <span class="feature-tag">多语言</span>
+                            <span class="feature-tag">情感表达</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.4/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                    
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>Runway ML</h3>
+                        <p class="tool-provider">多功能AI创意工具，支持图像、视频和3D内容的生成与编辑。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">视频生成</span>
+                            <span class="feature-tag">图像编辑</span>
+                            <span class="feature-tag">3D建模</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.8/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                    
+                    <article class="card tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <h3>Synthesia</h3>
+                        <p class="tool-provider">AI视频生成平台，可以使用虚拟形象创建多语言视频内容。</p>
+                        <div class="tool-features">
+                            <span class="feature-tag">虚拟形象</span>
+                            <span class="feature-tag">多语言</span>
+                            <span class="feature-tag">快速制作</span>
+                        </div>
+                        <div class="tool-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9/5</span>
+                        </div>
+                        <a href="https://m.study.163.com/" class="tool-link" target="_blank">访问网站</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-comparison">
+            <h2 class="section-title special-font">工具比较</h2>
+            
+            <div class="comparison-table-container">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>工具名称</th>
+                            <th>主要功能</th>
+                            <th>定价模式</th>
+                            <th>适合人群</th>
+                            <th>评分</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ChatGPT</strong></td>
+                            <td>文本生成、对话、代码</td>
+                            <td><span class="pricing free">免费+付费</span></td>
+                            <td>所有人</td>
+                            <td><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td><strong>Midjourney</strong></td>
+                            <td>图像生成、艺术创作</td>
+                            <td><span class="pricing premium">订阅制</span></td>
+                            <td>设计师、艺术家</td>
+                            <td><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></td>
+                        </tr>
+                        <tr>
+                            <td><strong>DALL-E</strong></td>
+                            <td>图像生成、编辑</td>
+                            <td><span class="pricing usage">按使用量付费</span></td>
+                            <td>创作者、开发者</td>
+                            <td><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td><strong>Runway ML</strong></td>
+                            <td>视频生成、编辑</td>
+                            <td><span class="pricing premium">订阅制</span></td>
+                            <td>视频创作者</td>
+                            <td><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="comparison-legend">
+                <span class="legend-item"><span class="pricing free"></span> 免费+付费模式</span>
+                <span class="legend-item"><span class="pricing premium"></span> 高级订阅制</span>
+                <span class="legend-item"><span class="pricing usage"></span> 按使用量付费</span>
+            </div>
+        </section>
+
+        <section class="tool-ecosystem">
+            <h2 class="section-title special-font">AIGC工具生态</h2>
+            
+            <div class="ecosystem-diagram">
+                <div class="ecosystem-center">
+                    <i class="fas fa-brain"></i>
+                    <p>AIGC核心</p>
+                </div>
+                
+                <div class="ecosystem-layer">
+                    <div class="ecosystem-node text-gen">
+                        <i class="fas fa-font"></i>
+                        <p>文本生成</p>
+                    </div>
+                    <div class="ecosystem-node image-gen">
+                        <i class="fas fa-image"></i>
+                        <p>图像生成</p>
+                    </div>
+                    <div class="ecosystem-node audio-gen">
+                        <i class="fas fa-music"></i>
+                        <p>音频生成</p>
+                    </div>
+                    <div class="ecosystem-node video-gen">
+                        <i class="fas fa-film"></i>
+                        <p>视频生成</p>
+                    </div>
+                </div>
+                
+                <div class="ecosystem-layer outer">
+                    <div class="ecosystem-node writing">
+                        <p>写作<br>助手</p>
+                    </div>
+                    <div class="ecosystem-node marketing">
+                        <p>营销<br>内容</p>
+                    </div>
+                    <div class="ecosystem-node art">
+                        <p>艺术<br>创作</p>
+                    </div>
+                    <div class="ecosystem-node design">
+                        <p>产品<br>设计</p>
+                    </div>
+                    <div class="ecosystem-node education">
+                        <p>教育<br>工具</p>
+                    </div>
+                    <div class="ecosystem-node entertainment">
+                        <p>娱乐<br>内容</p>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="ecosystem-caption">AIGC工具生态系统从核心生成技术扩展到多领域应用，各工具相互补充，共同构建内容创作的未来。</p>
+        </section>
+
+        <div class="tool-footer">
+            <p>以上工具信息更新于2024年12月。工具功能、定价和适用性可能随时间变化，建议访问官方网站获取最新信息。</p>
+            <div class="footer-links">
+                <a href="resources.html" class="footer-link"><i class="fas fa-book"></i> 学习资源</a>
+                <a href="case-studies.html" class="footer-link"><i class="fas fa-project-diagram"></i> 案例研究</a>
+            </div>
+        </div>
+
+        <div class="navigation-links">
+            <a href="resources.html" class="prev-link"><i class="fas fa-arrow-left"></i> 学习资源</a>
+            <a href="case-studies.html" class="next-link">案例研究 <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AIGC探索</h3>
+                    <p>探索人工智能生成内容的前沿技术与应用，推动数字媒体领域的创新发展。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="tech.html">技术原理</a></li>
+                        <li><a href="applications.html">应用场景</a></li>
+                        <li><a href="trends.html">发展趋势</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>资源</h3>
+                    <ul class="footer-links">
+                        <li><a href="resources.html">学习资源</a></li>
+                        <li><a href="tools.html">AIGC工具</a></li>
+                        <li><a href="case-studies.html">案例研究</a></li>
+                        <li><a href="research.html">最新研究</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contact@aigc-explore.com">contact@aigc-explore.com</a></li>
+                        <li><a href="tel:+861234567890">+86 123 4567 890</a></li>
+                        <li>北京市海淀区中关村</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 数字媒体技术课程项目 - AIGC探索小组 | 本网站仅供教育用途</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 移动菜单切换
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('show');
+        });
+
+        // 导航高亮
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPath = window.location.pathname;
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            navLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                if (currentPath.includes(href) || (currentPath === '/' && href === 'index.html')) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+
+            // 确保当前页面的导航项有active类（针对tools.html）
+            document.querySelectorAll('.nav-links a[href="tools.html"]').forEach(link => {
+                if (currentPath.includes('tools.html')) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // 标签切换功能
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // 移除所有按钮的active类
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    // 为当前点击的按钮添加active类
+                    this.classList.add('active');
+                    
+                    // 获取要显示的标签ID
+                    const tabId = this.getAttribute('data-tab');
+                    
+                    // 隐藏所有标签内容
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    // 显示当前标签内容
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
